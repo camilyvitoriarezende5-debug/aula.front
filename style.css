@@ -1,0 +1,102 @@
+html{
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #321818;
+    color: white;
+    font-family: arial, sans-serif;
+    padding: 20px 80px;
+}
+#sessao-sobre{
+        background-color: #4f2727;
+            padding: 20px 80px;
+
+}
+
+
+header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .paragrafo {
+        color: rgb(214, 3, 73);
+        font-size: 60px;
+    }
+}
+
+.imgtop {
+    width: 180px;
+    height: 40px;
+}
+
+menu ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+a{
+    color:darkorchid;
+    text-decoration: none;
+}
+a:hover{
+    color: pink;
+}
+
+.container1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 80px;
+}
+
+.texto {
+    width: 350px;
+}
+
+.texto h2 {
+    font-size: 56px;
+    margin-bottom: 10px;
+}
+
+.texto h4 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.texto p {
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.botoes {
+    display: flex;
+    gap: 10px;
+}
+
+.botoes input[type="email"] {
+    padding: 8px;
+    width: 180px;
+    border-radius: 15px;
+}
+
+.botoes input[type="button"] {
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 15px;
+    height: 50px;
+}
+
+.imgbody img {
+    width: 500px;
+    height: 300px;
+}
+
